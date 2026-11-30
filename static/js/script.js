@@ -1,17 +1,131 @@
+// =========================================================================
+// KONFIGURASI UTAMA DYLF STOREacc (MUDAH DIEDIT)
+// =========================================================================
+const ADMIN_WA_NUMBER = "6285266953530";
+const QRIS_IMAGE_PATH = "static/img/produk/qris.png"; 
+const REALTIME_INTERVAL_MS = 15000; 
+
+// DATA PRICELIST TOP-UP, ITEM KHARISMA & PROMO
+const TOPUP_CATALOG_DATA = {
+    mlbb: {
+        name: "Mobile Legends",
+        icon: "fa-crown",
+        placeholder: "Contoh: 123456789 (2345)",
+        categories: [
+            {
+                title: "Promo Spesial MLBB",
+                icon: "fa-fire",
+                items: [
+                    { id: "ml-wdp1", name: "Weekly Diamond Pass (WDP)", note: "Total 220 DM + Starlight Point", price: 28500, badge: "TERLARIS" },
+                    { id: "ml-wdp2", name: "2x Weekly Diamond Pass", note: "Aktif 14 Hari Berturut-turut", price: 56500, badge: "HEMAT" },
+                    { id: "ml-twilight", name: "Twilight Pass", note: "Bonus Skin & Tiket Eksklusif", price: 145000, badge: "PROMO" }
+                ]
+            },
+            {
+                title: "Top-Up Diamond MLBB",
+                icon: "fa-gem",
+                items: [
+                    { id: "ml-86", name: "86 Diamonds", note: "78 + 8 Bonus DM", price: 22000 },
+                    { id: "ml-172", name: "172 Diamonds", note: "156 + 16 Bonus DM", price: 43500 },
+                    { id: "ml-257", name: "257 Diamonds", note: "234 + 23 Bonus DM", price: 65000 },
+                    { id: "ml-344", name: "344 Diamonds", note: "312 + 32 Bonus DM", price: 86500 },
+                    { id: "ml-514", name: "514 Diamonds", note: "468 + 46 Bonus DM", price: 129000 },
+                    { id: "ml-706", name: "706 Diamonds", note: "625 + 81 Bonus DM", price: 175000 },
+                    { id: "ml-1050", name: "1050 Diamonds", note: "933 + 117 Bonus DM", price: 260000 },
+                    { id: "ml-2195", name: "2195 Diamonds", note: "1860 + 335 Bonus DM", price: 525000 }
+                ]
+            },
+            {
+                title: "Item Kharisma & Starlight",
+                icon: "fa-heart",
+                items: [
+                    { id: "ml-rose", name: "Gold Rose (Gift)", note: "+1.000 Poin Kharisma", price: 15000, badge: "POPULER" },
+                    { id: "ml-angel", name: "Angel Ark (Gift)", note: "+5.000 Poin Kharisma", price: 68000 },
+                    { id: "ml-yacht", name: "Yacht / Kapal Pesiar", note: "+10.000 Poin Kharisma", price: 130000 },
+                    { id: "ml-lambo", name: "Supercar / Lamborghini", note: "+25.000 Poin Kharisma", price: 315000, badge: "SULTAN" },
+                    { id: "ml-sl1", name: "Starlight Card Normal", note: "Via Gift (Pertemanan 7 Hari)", price: 45000 },
+                    { id: "ml-sl2", name: "Starlight Card Plus", note: "Via Gift + Bonus Level", price: 105000 }
+                ]
+            }
+        ]
+    },
+    ff: {
+        name: "Free Fire",
+        icon: "fa-fire-flame-curved",
+        placeholder: "Contoh: 1234567890",
+        categories: [
+            {
+                title: "Promo & Membership FF",
+                icon: "fa-fire",
+                items: [
+                    { id: "ff-mm", name: "Membership Mingguan", note: "Total 450 Diamonds", price: 29000, badge: "PROMO" },
+                    { id: "ff-mb", name: "Membership Bulanan", note: "Total 2.600 Diamonds", price: 85000, badge: "HEMAT" },
+                    { id: "ff-bp", name: "Booyah Pass Card", note: "Akses Premium Season", price: 42000 }
+                ]
+            },
+            {
+                title: "Top-Up Diamond FF",
+                icon: "fa-gem",
+                items: [
+                    { id: "ff-70", name: "70 Diamonds", note: "Proses Kilat Via ID", price: 10000 },
+                    { id: "ff-140", name: "140 Diamonds", note: "Proses Kilat Via ID", price: 19500 },
+                    { id: "ff-355", name: "355 Diamonds", note: "Proses Kilat Via ID", price: 48000 },
+                    { id: "ff-720", name: "720 Diamonds", note: "Proses Kilat Via ID", price: 95000 },
+                    { id: "ff-1450", name: "1450 Diamonds", note: "Proses Kilat Via ID", price: 188000 },
+                    { id: "ff-2180", name: "2180 Diamonds", note: "Proses Kilat Via ID", price: 282000 }
+                ]
+            }
+        ]
+    },
+    promo: {
+        name: "Promo & Game Lain",
+        icon: "fa-bolt",
+        placeholder: "Masukkan User ID / Nickname Akun",
+        categories: [
+            {
+                title: "Flash Promo & Game Populer",
+                icon: "fa-bolt",
+                items: [
+                    { id: "pubg-60", name: "PUBG Mobile - 60 UC", note: "Region Indonesia / Global", price: 14500, badge: "FLASH" },
+                    { id: "pubg-325", name: "PUBG Mobile - 325 UC", note: "300 + 25 Bonus UC", price: 72000 },
+                    { id: "pubg-660", name: "PUBG Mobile - 660 UC", note: "600 + 60 Bonus UC", price: 142000, badge: "PROMO" },
+                    { id: "hok-80", name: "Honor of Kings - 80 Tokens", note: "Proses Cepat Via UID", price: 15000 },
+                    { id: "hok-240", name: "Honor of Kings - 240 Tokens", note: "Proses Cepat Via UID", price: 44000 },
+                    { id: "hok-wk", name: "Honor of Kings - Weekly Plus", note: "Kartu Mingguan Hemat", price: 39000 }
+                ]
+            }
+        ]
+    }
+};
+
+// STATE REAL-TIME STORE
+const realtimeChannels = [
+    { key: "testi-stok", previewId: "preview-testi-stok", fullId: "full-testi-stok", modalId: "modalTestiStok", folderName: "stok", isKatalog: false, waType: "", maxCheck: 300, label: "Testi Stok Akun", items: new Map(), descCache: new Map() },
+    { key: "testi-rekber", previewId: "preview-testi-rekber", fullId: "full-testi-rekber", modalId: "modalTestiRekber", folderName: "rekber", isKatalog: false, waType: "", maxCheck: 300, label: "Testi Jasa Rekber", items: new Map(), descCache: new Map() },
+    { key: "testi-topup", previewId: "preview-testi-topup", fullId: "full-testi-topup", modalId: "modalTestiTopup", folderName: "topup", isKatalog: false, waType: "", maxCheck: 200, label: "Testi Topup Item", items: new Map(), descCache: new Map() },
+    { key: "testi-convert", previewId: "preview-testi-convert", fullId: "full-testi-convert", modalId: "modalTestiConvert", folderName: "convert", isKatalog: false, waType: "", maxCheck: 200, label: "Testi Convert Saldo", items: new Map(), descCache: new Map() },
+    { key: "katalog-stok", previewId: null, fullId: "katalog-stok-grid", modalId: "modalKatalogStok", folderName: "stok", isKatalog: true, waType: "Stok Akun", maxCheck: 300, label: "Stok Akun Baru", items: new Map(), descCache: new Map() }
+];
+
+let selectedTopupGame = "mlbb";
+let selectedTopupItem = null;
+let realtimeTimer = null;
+let isSyncingNow = false;
+
 function googleTranslateElementInit() {
     new google.translate.TranslateElement({ pageLanguage: 'id', includedLanguages: 'id,en,ms', autoDisplay: false }, 'google_translate_element');
 }
 
 document.addEventListener("DOMContentLoaded", () => {
     const savedTheme = localStorage.getItem('theme');
-    if(savedTheme === 'light') {
+    if (savedTheme === 'light') {
         document.body.classList.add('light-mode');
         const themeIcon = document.getElementById('themeIcon');
-        if(themeIcon) { themeIcon.classList.remove('fa-moon'); themeIcon.classList.add('fa-sun'); }
+        if (themeIcon) { themeIcon.classList.remove('fa-moon'); themeIcon.classList.add('fa-sun'); }
     }
 
     const welcomeTextContainer = document.getElementById("welcomeText");
-    if(welcomeTextContainer) {
+    if (welcomeTextContainer) {
         welcomeTextContainer.innerHTML = ""; 
         const textToAnimate = "Welcome To DYLF STOREacc"; 
         const words = textToAnimate.split(" ");
@@ -20,8 +134,8 @@ document.addEventListener("DOMContentLoaded", () => {
         words.forEach((word) => {
             const wordContainer = document.createElement("span");
             wordContainer.className = "word-box";
-            if(word === "DYLF") wordContainer.classList.add("text-logo-dylf");
-            if(word === "STOREacc") wordContainer.classList.add("text-logo-store");
+            if (word === "DYLF") wordContainer.classList.add("text-logo-dylf");
+            if (word === "STOREacc") wordContainer.classList.add("text-logo-store");
             word.split("").forEach((char) => {
                 const charSpan = document.createElement("span");
                 charSpan.className = "letter-box";
@@ -35,7 +149,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         setTimeout(() => {
             const preloader = document.getElementById("preloader");
-            if(preloader) {
+            if (preloader) {
                 preloader.style.opacity = "0";
                 setTimeout(() => { preloader.style.visibility = "hidden"; }, 800);
             }
@@ -44,14 +158,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
     new Swiper('.hero-carousel-container', { speed: 800, autoplay: { delay: 3000, disableOnInteraction: false }, pagination: { el: '.swiper-pagination', clickable: true }, loop: true });
 
-    setTimeout(() => {
-        loadDataDynamic('preview-testi-stok', 'full-testi-stok', 'stok', false, '', 300);
-        loadDataDynamic('preview-testi-rekber', 'full-testi-rekber', 'rekber', false, '', 300);
-        loadDataDynamic('preview-testi-topup', 'full-testi-topup', 'topup', false, '', 200);
-        loadDataDynamic('preview-testi-convert', 'full-testi-convert', 'convert', false, '', 200);
+    // Inisialisasi Katalog Top-Up & QRIS
+    initTopupCatalog();
 
-        loadDataDynamic(null, 'katalog-stok-grid', 'stok', true, 'Stok Akun', 300);
-        loadDataDynamic(null, 'katalog-topup-grid', 'topup', true, 'Topup Item', 200);
+    // Muat data awal + mulai Real-Time Sync Engine
+    setTimeout(async () => {
+        await runRealtimeSync(false);
+        startRealtimeEngine();
     }, 500);
     
     initScrollReveal();
@@ -64,7 +177,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     function toggleSidebar() { sidebar.classList.toggle('active'); overlay.classList.toggle('active'); }
 
-    if(menuBtn && closeBtn && overlay) {
+    if (menuBtn && closeBtn && overlay) {
         menuBtn.addEventListener('click', toggleSidebar);
         closeBtn.addEventListener('click', toggleSidebar);
         overlay.addEventListener('click', toggleSidebar);
@@ -75,7 +188,7 @@ document.addEventListener("DOMContentLoaded", () => {
 function toggleTheme() {
     document.body.classList.toggle('light-mode');
     const themeIcon = document.getElementById('themeIcon');
-    if(document.body.classList.contains('light-mode')) {
+    if (document.body.classList.contains('light-mode')) {
         themeIcon.classList.remove('fa-moon'); themeIcon.classList.add('fa-sun');
         localStorage.setItem('theme', 'light');
     } else {
@@ -84,7 +197,6 @@ function toggleTheme() {
     }
 }
 
-// PERBAIKAN MUTLAK TRANSLATE (SAT-SET & GAIB)
 function changeLang(googleCode, langText, btnElement, flagCode) {
     document.getElementById('currentFlag').src = `https://flagcdn.com/w20/${flagCode}.png`;
     document.getElementById('currentLang').innerText = langText;
@@ -92,13 +204,11 @@ function changeLang(googleCode, langText, btnElement, flagCode) {
     btns.forEach(btn => btn.classList.remove('active'));
     btnElement.classList.add('active');
     
-    // Paksa Eksekusi Select Google
     let selectField = document.querySelector(".goog-te-combo");
     if (selectField) { 
         selectField.value = googleCode; 
         selectField.dispatchEvent(new Event("change")); 
     } else {
-        // Fallback gaib tanpa terlihat
         document.cookie = `googtrans=/id/${googleCode}; path=/`;
         document.cookie = `googtrans=/id/${googleCode}; domain=.${location.hostname}; path=/`;
         window.location.reload();
@@ -111,79 +221,195 @@ window.zoomImage = function(src) {
     openModal('imageZoomModal');
 }
 
-// KUNCI URUTAN (TERBARU 100% PASTI DI ATAS)
-async function loadDataDynamic(previewId, fullId, folderName, isKatalog, waType, maxCheck) {
-    const preview = previewId ? document.getElementById(previewId) : null;
-    const full = document.getElementById(fullId);
-    
-    if (preview && !isKatalog) { 
-        preview.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 20px;"><i class="fa-solid fa-spinner fa-spin text-cyan" style="font-size: 1.5rem;"></i></div>`; 
-    }
-    if (full) { 
-        full.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 40px;"><i class="fa-solid fa-spinner fa-spin text-cyan" style="font-size: 2rem;"></i><p class="text-muted" style="margin-top: 15px; font-size: 0.9rem;">Memuat Data...</p></div>`; 
-    }
+// =========================================================================
+// 1. SISTEM REAL-TIME AUTO-SYNC (TANPA REFRESH & TANPA FLICKER)
+// =========================================================================
+function startRealtimeEngine() {
+    if (realtimeTimer) clearInterval(realtimeTimer);
+    realtimeTimer = setInterval(() => {
+        runRealtimeSync(true);
+    }, REALTIME_INTERVAL_MS);
 
-    let validItems = [];
-    let consecutiveEmpty = 0;
-    const batchSize = 10;
-    let i = 1;
-
-    // Lacak gambar (Mencegah putus di tengah jika ada gap angka)
-    while (consecutiveEmpty < 10 && i <= maxCheck) {
-        let promises = [];
-        for (let j = 0; j < batchSize; j++) {
-            promises.push(checkImg(i + j));
+    document.addEventListener("visibilitychange", () => {
+        if (!document.hidden) {
+            runRealtimeSync(true);
         }
+    });
+}
 
-        let results = await Promise.all(promises);
+async function manualLiveRefresh() {
+    updateLiveBadgeText("CHECKING...");
+    await runRealtimeSync(true);
+    showLiveToast("Sinkronisasi selesai! Data sudah paling terbaru.", null);
+}
 
-        for (let res of results) {
-            if (res) {
-                validItems.push(res);
-                consecutiveEmpty = 0;
-            } else {
-                consecutiveEmpty++;
-            }
+function updateLiveBadgeText(statusText) {
+    const el = document.getElementById("liveSyncText");
+    if (el) el.textContent = statusText;
+}
+
+function formatCurrentClock() {
+    const now = new Date();
+    return now.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+}
+
+async function runRealtimeSync(isBackground) {
+    if (isSyncingNow) return;
+    isSyncingNow = true;
+
+    try {
+        await Promise.all(realtimeChannels.map(channel => syncSingleChannel(channel, isBackground)));
+        updateLiveBadgeText(`LIVE • ${formatCurrentClock()}`);
+    } finally {
+        isSyncingNow = false;
+    }
+}
+
+async function syncSingleChannel(channel, isBackground) {
+    const preview = channel.previewId ? document.getElementById(channel.previewId) : null;
+    const full = document.getElementById(channel.fullId);
+
+    // Tampilkan spinner hanya saat muat pertama kali
+    if (!isBackground && channel.items.size === 0) {
+        if (preview && !channel.isKatalog) {
+            preview.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 20px;"><i class="fa-solid fa-spinner fa-spin text-cyan" style="font-size: 1.5rem;"></i></div>`;
         }
-        if (consecutiveEmpty >= 10) break;
-        i += batchSize;
+        if (full) {
+            full.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 40px;"><i class="fa-solid fa-spinner fa-spin text-cyan" style="font-size: 2rem;"></i><p class="text-muted" style="margin-top: 15px; font-size: 0.9rem;">Memuat Data...</p></div>`;
+        }
     }
 
-    // PAKSAAN MUTLAK URUTAN: Nomor terbesar (terbaru) PASTI berada paling atas
-    validItems.sort((a, b) => b.id - a.id);
+    const baseFolder = channel.isKatalog ? "katalog" : "testimoni";
+    const cacheTag = isBackground ? `?rt=${Date.now()}` : "";
 
-    function checkImg(id) {
+    function probeImage(id, bustCache = false) {
+        const suffix = bustCache ? `?rt=${Date.now()}` : "";
         return new Promise(resolve => {
-            let img = new Image();
-            img.onload = () => resolve({ id: id, src: img.src });
+            const img = new Image();
+            img.onload = () => resolve({ id: id, src: `static/img/${baseFolder}/${channel.folderName}/${id}.jpg${suffix}` });
             img.onerror = () => {
-                let imgPng = new Image();
-                imgPng.onload = () => resolve({ id: id, src: imgPng.src });
+                const imgPng = new Image();
+                imgPng.onload = () => resolve({ id: id, src: `static/img/${baseFolder}/${channel.folderName}/${id}.png${suffix}` });
                 imgPng.onerror = () => resolve(null);
-                imgPng.src = `static/img/${isKatalog ? 'katalog' : 'testimoni'}/${folderName}/${id}.png`;
+                imgPng.src = `static/img/${baseFolder}/${channel.folderName}/${id}.png${suffix}`;
             };
-            img.src = `static/img/${isKatalog ? 'katalog' : 'testimoni'}/${folderName}/${id}.jpg`;
+            img.src = `static/img/${baseFolder}/${channel.folderName}/${id}.jpg${suffix}`;
         });
     }
 
-    let fullHTML = '';
-    let previewHTML = '';
+    let newlyAdded = [];
+    let hasChanges = false;
 
-    if (validItems.length === 0) {
-        if(isKatalog) {
-            fullHTML = `<div style="grid-column: 1/-1; text-align:center; padding: 30px 10px; background: rgba(0,0,0,0.2); border-radius: 12px; border: 1px dashed rgba(255,255,255,0.1);"><i class="fa-solid fa-box-open text-muted" style="font-size: 3rem; margin-bottom: 15px;"></i><h4 style="color: var(--putih); margin-bottom: 5px;">Stok Belum Tersedia</h4><p class="text-muted" style="font-size:0.9rem;">Saat ini belum ada ${waType} yang dipublikasikan. Silakan hubungi admin.</p></div>`;
+    if (!isBackground) {
+        // Scan awal menyeluruh
+        let consecutiveEmpty = 0;
+        const batchSize = 10;
+        let i = 1;
+
+        while (consecutiveEmpty < 10 && i <= channel.maxCheck) {
+            const promises = [];
+            for (let j = 0; j < batchSize; j++) {
+                if (i + j <= channel.maxCheck) promises.push(probeImage(i + j, false));
+            }
+            const results = await Promise.all(promises);
+            for (const res of results) {
+                if (res) {
+                    channel.items.set(res.id, res);
+                    consecutiveEmpty = 0;
+                } else {
+                    consecutiveEmpty++;
+                }
+            }
+            if (consecutiveEmpty >= 10) break;
+            i += batchSize;
+        }
+        hasChanges = true;
+    } else {
+        // Pengecekan Real-Time Incremental (cek ID baru di atas ID tertinggi + cek ID kosong di bawahnya)
+        const existingIds = Array.from(channel.items.keys());
+        const currentMax = existingIds.length > 0 ? Math.max(...existingIds) : 0;
+        const probeTargets = new Set();
+
+        // Cek 15 slot nomor berikutnya di atas nomor tertinggi saat ini
+        for (let nextId = currentMax + 1; nextId <= Math.min(currentMax + 15, channel.maxCheck); nextId++) {
+            probeTargets.add(nextId);
+        }
+        // Cek juga celah nomor yang belum terisi di bawah currentMax (maks 10 celah)
+        let gapChecked = 0;
+        for (let g = currentMax; g >= 1 && gapChecked < 10; g--) {
+            if (!channel.items.has(g)) {
+                probeTargets.add(g);
+                gapChecked++;
+            }
+        }
+
+        if (probeTargets.size > 0) {
+            const results = await Promise.all(Array.from(probeTargets).map(id => probeImage(id, true)));
+            for (const res of results) {
+                if (res && !channel.items.has(res.id)) {
+                    channel.items.set(res.id, res);
+                    newlyAdded.push(res);
+                    hasChanges = true;
+                }
+            }
+        }
+
+        // Jika katalog stok, periksa apakah ada item lama yang dihapus (sold out) atau deskripsi .txt berubah
+        if (channel.isKatalog && existingIds.length > 0) {
+            const verifyResults = await Promise.all(existingIds.map(id => probeImage(id, true)));
+            verifyResults.forEach((res, idx) => {
+                const targetId = existingIds[idx];
+                if (!res && channel.items.has(targetId)) {
+                    channel.items.delete(targetId);
+                    channel.descCache.delete(targetId);
+                    hasChanges = true;
+                }
+            });
+        }
+    }
+
+    if (hasChanges) {
+        renderChannelDOM(channel, cacheTag);
+    }
+
+    // Jika ada pembaruan deskripsi .txt pada katalog stok saat background sync
+    if (isBackground && channel.isKatalog && channel.items.size > 0) {
+        for (const item of channel.items.values()) {
+            fetchAndUpdateKatalogDesc(channel, item.id, `?rt=${Date.now()}`, true);
+        }
+    }
+
+    // Munculkan notifikasi real-time jika ada data baru masuk saat user berada di halaman
+    if (isBackground && newlyAdded.length > 0) {
+        const count = newlyAdded.length;
+        showLiveToast(`Update Baru: +${count} ${channel.label} baru saja masuk!`, channel.modalId);
+    }
+}
+
+function renderChannelDOM(channel, cacheTag = "") {
+    const preview = channel.previewId ? document.getElementById(channel.previewId) : null;
+    const full = document.getElementById(channel.fullId);
+
+    const sortedItems = Array.from(channel.items.values()).sort((a, b) => b.id - a.id);
+
+    let fullHTML = "";
+    let previewHTML = "";
+
+    if (sortedItems.length === 0) {
+        if (channel.isKatalog) {
+            fullHTML = `<div style="grid-column: 1/-1; text-align:center; padding: 30px 10px; background: rgba(0,0,0,0.2); border-radius: 12px; border: 1px dashed rgba(255,255,255,0.1);"><i class="fa-solid fa-box-open text-muted" style="font-size: 3rem; margin-bottom: 15px;"></i><h4 style="color: var(--putih); margin-bottom: 5px;">Stok Belum Tersedia</h4><p class="text-muted" style="font-size:0.9rem;">Saat ini belum ada ${channel.waType} yang dipublikasikan. Silakan hubungi admin.</p></div>`;
         } else {
             fullHTML = `<div style="grid-column: 1/-1; text-align:center; padding: 20px;"><p class="text-muted" style="font-size:0.85rem;">Belum ada testimoni.</p></div>`;
             previewHTML = fullHTML;
         }
     } else {
-        validItems.forEach((item, index) => {
-            if (isKatalog) {
-                // RASIO OTOMATIS: Stok = 3:4, Topup = 16:9
-                const imgClass = (folderName === 'stok') ? 'katalog-img-stok' : 'katalog-img-topup';
-                const msg = encodeURIComponent(`Halo Admin Dileppp, saya tertarik dengan [${waType}] yang ada di Katalog Web (Gambar No. ${item.id}). Apakah masih tersedia?`);
-                const cardId = `katalog-card-${folderName}-${item.id}`;
-                
+        sortedItems.forEach((item, index) => {
+            if (channel.isKatalog) {
+                const imgClass = (channel.folderName === 'stok') ? 'katalog-img-stok' : 'katalog-img-topup';
+                const msg = encodeURIComponent(`Halo Admin Dileppp, saya tertarik dengan [${channel.waType}] yang ada di Katalog Web (Gambar No. ${item.id}). Apakah masih tersedia?`);
+                const cardId = `katalog-card-${channel.folderName}-${item.id}`;
+                const cachedDesc = channel.descCache.get(item.id);
+
                 fullHTML += `
                 <div class="katalog-item-card">
                     <div class="katalog-img-box ${imgClass}" onclick="zoomImage('${item.src}')" style="cursor: zoom-in;" title="Klik untuk perbesar">
@@ -191,50 +417,309 @@ async function loadDataDynamic(previewId, fullId, folderName, isKatalog, waType,
                         <div class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                     </div>
                     <div class="katalog-desc" id="${cardId}-desc">
-                        <i class="fa-solid fa-spinner fa-spin text-cyan"></i> Memuat keterangan...
+                        ${cachedDesc ? cachedDesc : '<i class="fa-solid fa-spinner fa-spin text-cyan"></i> Memuat keterangan...'}
                     </div>
                     <div class="katalog-action">
-                        <a href="https://wa.me/6285266953530?text=${msg}" target="_blank" class="btn-primary" style="width: 100%; padding: 10px; font-size: 0.85rem;"><i class="fa-brands fa-whatsapp"></i> Tanyakan Admin</a>
+                        <a href="https://wa.me/${ADMIN_WA_NUMBER}?text=${msg}" target="_blank" class="btn-primary" style="width: 100%; padding: 10px; font-size: 0.85rem;"><i class="fa-brands fa-whatsapp"></i> Tanyakan Admin</a>
                     </div>
                 </div>`;
-                
-                fetch(`static/img/katalog/${folderName}/${item.id}.txt`)
-                    .then(res => { if(res.ok) return res.text(); throw new Error('No desc'); })
-                    .then(text => {
-                        let formattedText = text.replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\n/g, "<br>");
-                        document.getElementById(`${cardId}-desc`).innerHTML = `<div style="color: var(--putih);">${formattedText}</div>`;
-                    })
-                    .catch(() => {
-                        document.getElementById(`${cardId}-desc`).innerHTML = `<span style="font-size:0.85rem; font-style:italic;">Detail spesifikasi & harga silakan tanyakan langsung ke admin via WhatsApp.</span>`;
-                    });
-
             } else {
-                const isTopup = (folderName === 'topup');
-                
-                // PREVIEW DI BERANDA: SEMUA WAJIB KOTAK (1:1)
-                const testiPreviewHTML = `<div class="testi-item"><img src="${item.src}" loading="lazy"></div>`;
+                const isTopup = (channel.folderName === 'topup');
+                const testiPreviewHTML = `<div class="testi-item" onclick="zoomImage('${item.src}')"><img src="${item.src}" loading="lazy"></div>`;
                 if (index < 4) previewHTML += testiPreviewHTML;
 
-                // FULL MODAL: Khusus topup jadi portrait/bebas panjangnya, yang lain tetap kotak
                 if (isTopup) {
-                    fullHTML += `<div class="testi-item-portrait"><img src="${item.src}" loading="lazy"></div>`;
+                    fullHTML += `<div class="testi-item-portrait" onclick="zoomImage('${item.src}')"><img src="${item.src}" loading="lazy"></div>`;
                 } else {
-                    fullHTML += `<div class="testi-item"><img src="${item.src}" loading="lazy"></div>`;
+                    fullHTML += `<div class="testi-item" onclick="zoomImage('${item.src}')"><img src="${item.src}" loading="lazy"></div>`;
                 }
             }
         });
     }
 
     if (full) full.innerHTML = fullHTML;
-    if (preview && !isKatalog) preview.innerHTML = previewHTML;
+    if (preview && !channel.isKatalog) preview.innerHTML = previewHTML;
+
+    if (channel.isKatalog && sortedItems.length > 0) {
+        sortedItems.forEach(item => {
+            fetchAndUpdateKatalogDesc(channel, item.id, cacheTag, false);
+        });
+    }
 }
 
-// POP-UP ANTI-LAG PAKE SISTEM FLEX
+function fetchAndUpdateKatalogDesc(channel, id, cacheTag = "", onlyIfChanged = false) {
+    const cardId = `katalog-card-${channel.folderName}-${id}`;
+    fetch(`static/img/katalog/${channel.folderName}/${id}.txt${cacheTag}`)
+        .then(res => { if (res.ok) return res.text(); throw new Error('No desc'); })
+        .then(text => {
+            const formattedText = text.replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\n/g, "<br>");
+            const htmlVal = `<div style="color: var(--putih);">${formattedText}</div>`;
+            if (onlyIfChanged && channel.descCache.get(id) === htmlVal) return;
+            channel.descCache.set(id, htmlVal);
+            const descEl = document.getElementById(`${cardId}-desc`);
+            if (descEl) descEl.innerHTML = htmlVal;
+        })
+        .catch(() => {
+            const fallbackVal = `<span style="font-size:0.85rem; font-style:italic;">Detail spesifikasi & harga silakan tanyakan langsung ke admin via WhatsApp.</span>`;
+            if (onlyIfChanged && channel.descCache.get(id) === fallbackVal) return;
+            channel.descCache.set(id, fallbackVal);
+            const descEl = document.getElementById(`${cardId}-desc`);
+            if (descEl) descEl.innerHTML = fallbackVal;
+        });
+}
+
+function showLiveToast(message, targetModalId) {
+    const container = document.getElementById("liveToastContainer");
+    if (!container) return;
+
+    const toast = document.createElement("div");
+    toast.className = "live-toast";
+    toast.innerHTML = `
+        <div style="display:flex; align-items:center; gap:8px;">
+            <i class="fa-solid fa-bolt text-cyan"></i>
+            <span>${message}</span>
+        </div>
+        ${targetModalId ? `<button type="button" class="live-toast-btn" onclick="openModal('${targetModalId}'); this.parentElement.remove();">Lihat</button>` : ""}
+    `;
+    container.appendChild(toast);
+
+    setTimeout(() => {
+        if (toast.parentElement) {
+            toast.style.opacity = "0";
+            toast.style.transition = "opacity 0.3s ease";
+            setTimeout(() => toast.remove(), 300);
+        }
+    }, 5500);
+}
+
+// =========================================================================
+// 2. FITUR FAQ INTERAKTIF (ACCORDION & FILTER)
+// =========================================================================
+function toggleFaq(btnElement) {
+    const item = btnElement.parentElement;
+    const isAlreadyOpen = item.classList.contains("open");
+    document.querySelectorAll(".faq-item").forEach(el => el.classList.remove("open"));
+    if (!isAlreadyOpen) {
+        item.classList.add("open");
+    }
+}
+
+function filterFaq(category, btnElement) {
+    document.querySelectorAll(".faq-filter-btn").forEach(btn => btn.classList.remove("active"));
+    btnElement.classList.add("active");
+
+    document.querySelectorAll(".faq-item").forEach(item => {
+        const itemCat = item.getAttribute("data-category");
+        if (category === "all" || itemCat === category) {
+            item.style.display = "block";
+        } else {
+            item.style.display = "none";
+        }
+    });
+}
+
+// =========================================================================
+// 3. FITUR KATALOG TOP-UP PRICELIST (DIAMOND, KHARISMA, PROMO + QRIS -> WA)
+// =========================================================================
+function formatRupiah(angka) {
+    return "Rp " + Number(angka).toLocaleString("id-ID");
+}
+
+function initTopupCatalog() {
+    const tabsContainer = document.getElementById("topupGameTabs");
+    if (!tabsContainer) return;
+
+    const gameKeys = Object.keys(TOPUP_CATALOG_DATA);
+    tabsContainer.innerHTML = gameKeys.map(key => {
+        const game = TOPUP_CATALOG_DATA[key];
+        const activeClass = key === selectedTopupGame ? "active" : "";
+        return `
+            <button type="button" class="topup-game-tab ${activeClass}" onclick="selectTopupGame('${key}')">
+                <i class="fa-solid ${game.icon}"></i> ${game.name}
+            </button>
+        `;
+    }).join("");
+
+    // Setup fallback gambar QRIS jika ekstensi .jpg atau belum diupload
+    const qrisImg = document.getElementById("topupQrisImg");
+    if (qrisImg) {
+        qrisImg.onerror = function() {
+            if (!this.dataset.triedJpg) {
+                this.dataset.triedJpg = "true";
+                this.src = "static/img/produk/qris.jpg";
+            } else {
+                this.src = "https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=DYLF_STOREACC_QRIS_PAYMENT";
+            }
+        };
+    }
+
+    renderTopupGameContent(selectedTopupGame);
+}
+
+function selectTopupGame(gameKey) {
+    selectedTopupGame = gameKey;
+    selectedTopupItem = null;
+
+    const tabsContainer = document.getElementById("topupGameTabs");
+    if (tabsContainer) {
+        const gameKeys = Object.keys(TOPUP_CATALOG_DATA);
+        tabsContainer.innerHTML = gameKeys.map(key => {
+            const game = TOPUP_CATALOG_DATA[key];
+            const activeClass = key === selectedTopupGame ? "active" : "";
+            return `
+                <button type="button" class="topup-game-tab ${activeClass}" onclick="selectTopupGame('${key}')">
+                    <i class="fa-solid ${game.icon}"></i> ${game.name}
+                </button>
+            `;
+        }).join("");
+    }
+
+    renderTopupGameContent(gameKey);
+    updateTopupCheckout();
+}
+
+function renderTopupGameContent(gameKey) {
+    const gameData = TOPUP_CATALOG_DATA[gameKey];
+    const container = document.getElementById("topupPricelistContainer");
+    const userIdInput = document.getElementById("topupUserId");
+    if (!gameData || !container) return;
+
+    if (userIdInput) {
+        userIdInput.placeholder = gameData.placeholder;
+    }
+
+    container.innerHTML = gameData.categories.map(cat => {
+        const itemsHtml = cat.items.map(item => {
+            const isSelected = selectedTopupItem && selectedTopupItem.id === item.id ? "selected" : "";
+            return `
+                <div class="topup-item-card ${isSelected}" onclick="selectTopupItem('${gameKey}', '${item.id}')">
+                    ${item.badge ? `<span class="topup-item-badge">${item.badge}</span>` : ""}
+                    <div>
+                        <div class="topup-item-name">${item.name}</div>
+                        <div class="topup-item-note">${item.note}</div>
+                    </div>
+                    <div class="topup-item-price">${formatRupiah(item.price)}</div>
+                </div>
+            `;
+        }).join("");
+
+        return `
+            <div class="topup-category-group">
+                <div class="topup-category-title"><i class="fa-solid ${cat.icon}"></i> ${cat.title}</div>
+                <div class="topup-items-grid">${itemsHtml}</div>
+            </div>
+        `;
+    }).join("");
+}
+
+function selectTopupItem(gameKey, itemId) {
+    const gameData = TOPUP_CATALOG_DATA[gameKey];
+    if (!gameData) return;
+
+    let foundItem = null;
+    for (const cat of gameData.categories) {
+        const match = cat.items.find(i => i.id === itemId);
+        if (match) {
+            foundItem = { ...match, gameName: gameData.name, categoryTitle: cat.title };
+            break;
+        }
+    }
+
+    selectedTopupItem = foundItem;
+    renderTopupGameContent(gameKey);
+    updateTopupCheckout();
+
+    const checkoutBox = document.getElementById("topupCheckoutBox");
+    if (checkoutBox) {
+        checkoutBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+}
+
+function updateTopupCheckout() {
+    const placeholder = document.getElementById("topupCheckoutPlaceholder");
+    const activeBox = document.getElementById("topupCheckoutActive");
+    if (!placeholder || !activeBox) return;
+
+    if (!selectedTopupItem) {
+        placeholder.style.display = "block";
+        activeBox.style.display = "none";
+        return;
+    }
+
+    placeholder.style.display = "none";
+    activeBox.style.display = "grid";
+
+    const rawId = (document.getElementById("topupUserId")?.value || "").trim();
+    const rawNick = (document.getElementById("topupNickname")?.value || "").trim();
+    const displayAccount = rawId
+        ? (rawNick ? `${rawId} (${rawNick})` : rawId)
+        : "Belum diisi (isi di atas)";
+
+    document.getElementById("summaryGame").textContent = selectedTopupItem.gameName;
+    document.getElementById("summaryItem").textContent = selectedTopupItem.name;
+    document.getElementById("summaryAccount").textContent = displayAccount;
+    document.getElementById("summaryPrice").textContent = formatRupiah(selectedTopupItem.price);
+}
+
+function zoomCurrentQris() {
+    const qrisImg = document.getElementById("topupQrisImg");
+    if (qrisImg && qrisImg.src) {
+        zoomImage(qrisImg.src);
+    }
+}
+
+function copyTopupNominal() {
+    if (!selectedTopupItem) return;
+    navigator.clipboard?.writeText(String(selectedTopupItem.price));
+    showLiveToast(`Nominal ${formatRupiah(selectedTopupItem.price)} berhasil disalin!`, null);
+}
+
+function proceedTopupToWA() {
+    if (!selectedTopupItem) return;
+
+    const userIdInput = document.getElementById("topupUserId");
+    const rawId = (userIdInput?.value || "").trim();
+    const rawNick = (document.getElementById("topupNickname")?.value || "").trim();
+
+    if (!rawId) {
+        userIdInput?.focus();
+        showLiveToast("Masukkan User ID / Server akun game terlebih dahulu ya!", null);
+        return;
+    }
+
+    const qrisImgEl = document.getElementById("topupQrisImg");
+    const qrisFullUrl = qrisImgEl ? qrisImgEl.src : new URL(QRIS_IMAGE_PATH, window.location.href).href;
+    const accountLine = rawNick ? `${rawId} (Nick: ${rawNick})` : rawId;
+
+    const waText = [
+        "Halo Admin Dileppp, saya mau order Top-Up via Web DYLF STOREacc:",
+        "",
+        `• Game: ${selectedTopupItem.gameName}`,
+        `• Item: ${selectedTopupItem.name} (${selectedTopupItem.note})`,
+        `• ID Tujuan: ${accountLine}`,
+        `• Nominal Bayar: ${formatRupiah(selectedTopupItem.price)}`,
+        `• Metode: QRIS DYLF STOREacc`,
+        "",
+        `Link QRIS Pembayaran:`,
+        `${qrisFullUrl}`,
+        "",
+        "Saya lampirkan bukti transfer QRIS-nya di bawah ini ya Min!"
+    ].join("\n");
+
+    const waUrl = `https://wa.me/${ADMIN_WA_NUMBER}?text=${encodeURIComponent(waText)}`;
+    window.open(waUrl, "_blank");
+}
+
+// =========================================================================
+// POP-UP & SCROLL REVEAL
+// =========================================================================
 function openModal(id) { 
-    document.getElementById(id).style.display = 'flex'; 
+    const el = document.getElementById(id);
+    if (el) el.style.display = 'flex'; 
 }
 function closeModal(id) { 
-    document.getElementById(id).style.display = 'none'; 
+    const el = document.getElementById(id);
+    if (el) el.style.display = 'none'; 
 }
 
 window.onclick = function(event) {
