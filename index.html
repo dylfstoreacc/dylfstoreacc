@@ -18,12 +18,18 @@
         <div class="welcome-text" id="welcomeText"></div>
     </div>
 
+    <!-- LIVE REAL-TIME TOAST NOTIFICATION -->
+    <div id="liveToastContainer" class="live-toast-container"></div>
+
     <!-- NAVBAR -->
     <nav id="navbar">
         <a href="#home" class="logo">
             <img src="static/img/produk/watermark_logo.png" alt="DYLF STOREacc" class="watermark-logo" onerror="this.src='https://via.placeholder.com/200x50/020617/06B6D4?text=DYLF+STORE'">
         </a>
         <div class="nav-right">
+            <button class="nav-faq-pill" onclick="openModal('faqModal')" title="Panduan & FAQ Pemula">
+                <i class="fa-solid fa-circle-question"></i> <span>FAQ</span>
+            </button>
             <div class="theme-toggle" onclick="toggleTheme()" title="Ubah Tema">
                 <i class="fa-solid fa-moon" id="themeIcon"></i>
             </div>
@@ -46,6 +52,7 @@
             <a href="#home" class="sidebar-link"><i class="fa-solid fa-house"></i> Beranda</a>
             <a href="#katalog" class="sidebar-link"><i class="fa-solid fa-layer-group"></i> Layanan Kami</a>
             <a href="#testimoni" class="sidebar-link"><i class="fa-solid fa-star"></i> Testimoni</a>
+            <a href="#" class="sidebar-link" onclick="openModal('faqModal'); return false;"><i class="fa-solid fa-circle-question"></i> FAQ & Panduan</a>
             <a href="#" class="sidebar-link" onclick="openModal('aboutStoreModal'); return false;"><i class="fa-solid fa-circle-info"></i> About Store</a>
             <a href="https://wa.me/6285266953530" target="_blank" class="sidebar-link" style="background: rgba(37, 211, 102, 0.1); color: #25D366; border: 1px solid rgba(37, 211, 102, 0.3);"><i class="fa-brands fa-whatsapp"></i> Chat Admin</a>
         </div>
@@ -73,6 +80,109 @@
     </div>
 
     <a href="https://wa.me/6285266953530" class="floating-wa" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+
+    <!-- MODAL FAQ & PANDUAN LENGKAP -->
+    <div id="faqModal" class="modal-overlay">
+        <div class="modal-content glass-card modal-large">
+            <span class="close-btn" onclick="closeModal('faqModal')">&times;</span>
+            <div class="modal-header">
+                <h2 class="section-title" style="font-size: 1.6rem; text-align: center;">
+                    <i class="fa-solid fa-circle-question text-cyan"></i> Pusat Bantuan & <span class="text-gradient-navy">FAQ</span>
+                </h2>
+                <p class="text-muted" style="font-size: 0.88rem; text-align: center; margin-top: 5px;">
+                    Panduan lengkap untuk pelanggan baru agar transaksi aman, cepat, dan tanpa bingung.
+                </p>
+                <div class="faq-filter-bar">
+                    <button class="faq-filter-btn active" onclick="filterFaq('all', this)">Semua</button>
+                    <button class="faq-filter-btn" onclick="filterFaq('umum', this)">Tentang Store</button>
+                    <button class="faq-filter-btn" onclick="filterFaq('rekber', this)">Rekber & Akun</button>
+                    <button class="faq-filter-btn" onclick="filterFaq('topup', this)">Topup & Convert</button>
+                </div>
+            </div>
+            <div class="modal-text-content">
+                <div class="faq-accordion-list" id="faqAccordionList">
+                    <div class="faq-item" data-category="umum">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>1. Apa itu DYLF STOREacc dan apakah 100% aman?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p><strong>DYLF STOREacc</strong> adalah ekosistem layanan digital terpercaya yang beroperasi sejak akhir 2020 dan dikelola langsung oleh admin <strong>Dileppp</strong>. Seluruh transaksi diawasi ketat dan didukung ratusan hingga ribuan bukti testimoni real-time yang bisa Abang/Kakak cek langsung di halaman utama website ini.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="rekber">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>2. Bagaimana cara membeli stok akun game atau sosmed di sini?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Caranya sangat mudah:</p>
+                            <ol>
+                                <li>Buka menu <strong>Jual Beli Akun Digital</strong> untuk melihat katalog stok terbaru (otomatis ter-update real-time).</li>
+                                <li>Klik foto akun untuk memperbesar gambar, lalu baca spesifikasi & harganya.</li>
+                                <li>Klik tombol <strong>Tanyakan Admin</strong> untuk terhubung langsung ke WhatsApp resmi kami.</li>
+                                <li>Lakukan pembayaran ke rekening/QRIS admin, terima data akun, amankan akun, dan transaksi selesai!</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="rekber">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>3. Apa fungsi Jasa Rekber / Middleman (MC) dan bagaimana alurnya?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p><strong>Rekber (Rekening Bersama)</strong> mencegah penipuan saat Anda bertransaksi dengan orang lain. Admin DYLF berperan sebagai penengah netral:</p>
+                            <ol>
+                                <li>Pembeli transfer dana ke Admin DYLF.</li>
+                                <li>Admin mengonfirmasi dana masuk kepada Penjual.</li>
+                                <li>Penjual menyerahkan data akun kepada Pembeli untuk dicek dan diamankan (ganti password/email/bind).</li>
+                                <li>Setelah Pembeli konfirmasi akun 100% aman, Admin mencairkan dana ke Penjual. Jika batal/bermasalah, dana kembali 100% utuh ke Pembeli.</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="topup">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>4. Bagaimana cara Top-Up Diamond / Item Kharisma & bayar pakai QRIS?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Buka menu <strong>Jasa Topup Item</strong>, pilih game (MLBB, Free Fire, atau Promo), masukkan <strong>User ID / Server</strong> akun game Anda, lalu pilih paket Diamond atau Item Kharisma yang diinginkan. Sistem akan langsung menampilkan <strong>QRIS DYLF STOREacc</strong> beserta nominal exact-nya. Setelah scan QRIS, tinggal klik tombol <strong>Lanjut ke WhatsApp</strong> dan kirim bukti transfer agar pesanan langsung diproses hitungan menit!</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="topup">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>5. Saldo apa saja yang bisa ditukar di Jasa Convert Saldo?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Kami melayani penukaran (convert) berbagai jenis saldo seperti <strong>Pulsa</strong> (Telkomsel, XL/Axis, Indosat, Tri, Smartfren) menjadi saldo E-Wallet/Bank, transfer antar <strong>E-Wallet</strong> (DANA, OVO, GoPay, ShopeePay) ke Rekening Bank atau sebaliknya, hingga <strong>Valas</strong> dengan rate bersahabat dan proses cepat.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" data-category="umum">
+                        <button class="faq-question" onclick="toggleFaq(this)">
+                            <span>6. Bagaimana cara mendapatkan info stok akun sultan terbaru lebih cepat?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Website ini sudah dilengkapi sistem <strong>Real-Time Auto-Sync</strong> sehingga stok dan testimoni baru muncul otomatis tanpa perlu refresh halaman. Selain itu, Anda juga bisa bergabung ke <strong>Channel Info Stok WhatsApp</strong> dan <strong>Grup Jual Beli Terbuka</strong> melalui tombol di bagian Layanan Kami.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-cta-box">
+                    <p style="font-size: 0.9rem; color: var(--putih); margin-bottom: 10px;">Masih ada pertanyaan yang belum terjawab?</p>
+                    <a href="https://wa.me/6285266953530?text=Halo%20Admin%20Dileppp,%20saya%20baru%20di%20web%20DYLF%20STOREacc%20dan%20ingin%20bertanya%20seputar%20layanan." target="_blank" class="btn-gradient-navy" style="width: 100%;">
+                        <i class="fa-brands fa-whatsapp"></i> Tanya Admin Dileppp Langsung
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- MODAL ABOUT STORE -->
     <div id="aboutStoreModal" class="modal-overlay">
@@ -102,7 +212,7 @@
             <div class="modal-text-content">
                 <h3 class="box-title" style="justify-content: center; margin-bottom: 20px; font-size: 1.5rem;"><i class="fa-solid fa-shield-halved text-purple"></i> Jasa Rekber & MC</h3>
                 <div style="text-align: left; color: var(--putih); font-size: 0.95rem; line-height: 1.6;">
-                    <p style="margin-bottom: 15px;"><strong>Apa itu Rekber / Middleman?</strong><br>Layanan pihak ketiga yang bertugas mengamankan dana dan data selama proses transaksi jual beli akun dari potensi penipuan (*scammer*).</p>
+                    <p style="margin-bottom: 15px;"><strong>Apa itu Rekber / Middleman?</strong><br>Layanan pihak ketiga yang bertugas mengamankan dana dan data selama proses transaksi jual beli akun dari potensi penipuan (<em>scammer</em>).</p>
                     <div style="margin-bottom: 15px; padding: 15px; background: rgba(139, 92, 246, 0.1); border-left: 4px solid var(--ungu-neon); border-radius: 8px;">
                         <strong style="color: var(--ungu-neon);">Analogi Cara Kerja:</strong><br>
                         <ol style="margin-left: 20px; margin-top: 5px; color: var(--abu);">
@@ -147,25 +257,95 @@
             <span class="close-btn" onclick="closeModal('modalKatalogStok')">&times;</span>
             <div class="modal-header">
                 <h3 class="box-title" style="justify-content: center; margin-bottom: 5px;"><i class="fa-solid fa-cart-shopping text-cyan"></i> Katalog Stok Akun</h3>
-                <p class="text-muted" style="font-size: 0.85rem; text-align: center; margin-bottom: 10px;">Klik foto untuk perbesar. Cek spesifikasi dan tanyakan admin!</p>
+                <p class="text-muted" style="font-size: 0.85rem; text-align: center; margin-bottom: 10px;">Klik foto untuk perbesar. Stok tersinkronisasi real-time!</p>
             </div>
-            <!-- Pembungkus scroll ditambahkan di sini agar rapi -->
             <div class="modal-text-content">
                 <div class="katalog-modal-grid" id="katalog-stok-grid"></div>
             </div>
         </div>
     </div>
 
-    <!-- MODAL KATALOG TOPUP -->
+    <!-- MODAL KATALOG TOPUP (PRICELIST DIAMOND, KHARISMA & PROMO + QRIS CHECKOUT) -->
     <div id="modalKatalogTopup" class="modal-overlay">
         <div class="modal-content glass-card modal-large">
             <span class="close-btn" onclick="closeModal('modalKatalogTopup')">&times;</span>
             <div class="modal-header">
-                <h3 class="box-title" style="justify-content: center; margin-bottom: 5px;"><i class="fa-solid fa-gem text-cyan"></i> Katalog Topup Item</h3>
-                <p class="text-muted" style="font-size: 0.85rem; text-align: center; margin-bottom: 10px;">Klik foto pricelist untuk perbesar.</p>
+                <h3 class="box-title" style="justify-content: center; margin-bottom: 4px;">
+                    <i class="fa-solid fa-gem text-cyan"></i> Pricelist Top-Up & Item Kharisma
+                </h3>
+                <p class="text-muted" style="font-size: 0.85rem; text-align: center;">
+                    Pilih game, masukkan ID akun, pilih nominal/item, lalu scan QRIS & konfirmasi ke WhatsApp!
+                </p>
             </div>
-            <div class="modal-text-content">
-                <div class="katalog-modal-grid" id="katalog-topup-grid"></div>
+            <div class="modal-text-content" id="topupModalBody">
+                <!-- 1. TABS PILIH GAME -->
+                <div class="topup-game-tabs" id="topupGameTabs"></div>
+
+                <!-- 2. FORM INPUT ID AKUN GAME -->
+                <div class="topup-account-box">
+                    <div class="topup-step-label"><span class="step-num">1</span> Masukkan Data Akun Tujuan</div>
+                    <div class="topup-input-row">
+                        <div class="topup-field">
+                            <label for="topupUserId">User ID / Server ID <span class="text-cyan">*</span></label>
+                            <input type="text" id="topupUserId" placeholder="Contoh: 123456789 (2345)" oninput="updateTopupCheckout()">
+                        </div>
+                        <div class="topup-field">
+                            <label for="topupNickname">Nickname (Opsional)</label>
+                            <input type="text" id="topupNickname" placeholder="Contoh: Dileppp" oninput="updateTopupCheckout()">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. DAFTAR PRICELIST (PROMO, DIAMOND, KHARISMA) -->
+                <div class="topup-pricelist-wrapper">
+                    <div class="topup-step-label"><span class="step-num">2</span> Pilih Nominal Diamond / Item Kharisma / Promo</div>
+                    <div id="topupPricelistContainer"></div>
+                </div>
+
+                <!-- 4. RINGKASAN ORDER + QRIS PEMBAYARAN + LANJUT WA -->
+                <div class="topup-checkout-box" id="topupCheckoutBox">
+                    <div class="topup-step-label"><span class="step-num">3</span> Pembayaran QRIS & Konfirmasi WhatsApp</div>
+                    <div id="topupCheckoutPlaceholder" class="topup-empty-selection">
+                        <i class="fa-solid fa-hand-pointer text-cyan"></i> Silakan klik salah satu paket pada pricelist di atas untuk memunculkan QRIS & total pembayaran.
+                    </div>
+                    <div id="topupCheckoutActive" class="topup-checkout-grid" style="display: none;">
+                        <div class="qris-preview-card">
+                            <div class="qris-badge-header">QRIS DYLF STOREacc</div>
+                            <div class="qris-img-wrapper" onclick="zoomCurrentQris()" title="Klik untuk perbesar QRIS">
+                                <img id="topupQrisImg" src="static/img/produk/qris.png" alt="QRIS DYLF STOREacc">
+                                <div class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i> Perbesar</div>
+                            </div>
+                            <p class="qris-caption">Klik gambar QRIS untuk memperbesar & screenshot saat transfer.</p>
+                        </div>
+
+                        <div class="order-summary-card">
+                            <div class="summary-row">
+                                <span>Game</span>
+                                <strong id="summaryGame">-</strong>
+                            </div>
+                            <div class="summary-row">
+                                <span>Paket / Item</span>
+                                <strong id="summaryItem" class="text-cyan">-</strong>
+                            </div>
+                            <div class="summary-row">
+                                <span>ID Tujuan</span>
+                                <strong id="summaryAccount">-</strong>
+                            </div>
+                            <div class="summary-total-box">
+                                <div>
+                                    <span style="font-size: 0.8rem; color: var(--abu); display: block;">Total Pembayaran QRIS</span>
+                                    <strong id="summaryPrice" class="summary-price-text">Rp 0</strong>
+                                </div>
+                                <button type="button" class="btn-copy-nominal" onclick="copyTopupNominal()" title="Salin Nominal">
+                                    <i class="fa-regular fa-copy"></i> Salin
+                                </button>
+                            </div>
+                            <button type="button" class="btn-gradient-navy" style="width: 100%; margin-top: 12px;" onclick="proceedTopupToWA()">
+                                <i class="fa-brands fa-whatsapp"></i> Lanjut ke WhatsApp (Kirim Order & QRIS)
+                            </button>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
@@ -219,7 +399,12 @@
     <!-- KONTEN UTAMA -->
     <main class="dashboard-layout" id="dashboard">
         <div class="glass-card hero-bento reveal" id="home">
-            <div class="badge-innovate"><i class="fa-solid fa-fire text-cyan"></i> Populer Sekarang!</div>
+            <div class="hero-top-badges">
+                <div class="badge-innovate"><i class="fa-solid fa-fire text-cyan"></i> Populer Sekarang!</div>
+                <button class="badge-faq-quick" onclick="openModal('faqModal')">
+                    <i class="fa-solid fa-circle-question"></i> Panduan / FAQ Pemula
+                </button>
+            </div>
             <h1 class="hero-title">Pusat Jual-Beli <br><span class="text-gradient-navy">Akun Digital</span></h1>
             
             <div class="swiper hero-carousel-container">
@@ -254,7 +439,7 @@
                 </div>
                 <div class="difibot-info">
                     <h4 class="difibot-title"><span class="text-cyan">DIFIBOT</span> V2</h4>
-                    <p class="difibot-desc">AI System Pengawas Transaksi.</p>
+                    <p class="difibot-desc">AI System Pengawas Transaksi & Live Sync.</p>
                 </div>
             </div>
         </div>
@@ -262,8 +447,11 @@
 
     <!-- KATALOG LAYANAN -->
     <section id="katalog" class="compact-section reveal">
-        <div class="section-header-left" style="margin-bottom: 15px;">
+        <div class="section-header-flex" style="margin-bottom: 15px;">
             <h2 class="section-title"><i class="fa-solid fa-layer-group text-cyan"></i> Layanan <span class="text-gradient-navy">DYLF STOREacc</span></h2>
+            <button class="btn-outline-navy" onclick="openModal('faqModal')" style="padding: 7px 14px; font-size: 0.85rem;">
+                <i class="fa-solid fa-circle-question"></i> Cara Transaksi (FAQ)
+            </button>
         </div>
 
         <div class="vip-banner-box">
@@ -299,7 +487,7 @@
                 <div class="service-icon"><i class="fa-solid fa-gem"></i></div>
                 <div class="card-body">
                     <h4>Jasa Topup Item</h4>
-                    <p>Cek Pricelist & Stok</p>
+                    <p>Pricelist DM, Kharisma & Promo</p>
                 </div>
             </div>
             <div class="product-card service-card" onclick="openModal('modalInfoConvert')">
@@ -314,8 +502,12 @@
 
     <!-- TESTIMONI KELOMPOK -->
     <section id="testimoni" class="compact-section reveal">
-        <div class="section-header-left">
+        <div class="section-header-flex">
             <h2 class="section-title"><i class="fa-solid fa-star text-cyan"></i> Pusat <span class="text-gradient-navy">Testimoni</span></h2>
+            <button type="button" class="live-sync-badge" id="liveSyncBadge" onclick="manualLiveRefresh()" title="Sinkronisasi otomatis tanpa refresh halaman">
+                <span class="live-dot"></span>
+                <span id="liveSyncText">LIVE SYNC</span>
+            </button>
         </div>
         
         <div class="bento-grid-2">
@@ -357,6 +549,7 @@
                 <a href="#home">Beranda</a>
                 <a href="#katalog">Katalog & Layanan</a>
                 <a href="#testimoni">Pusat Testimoni</a>
+                <a href="#" onclick="openModal('faqModal'); return false;">FAQ & Panduan</a>
             </div>
             <div class="footer-col">
                 <h4>Sosial Media Store</h4>
