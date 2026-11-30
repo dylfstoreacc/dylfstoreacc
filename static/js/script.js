@@ -16,35 +16,35 @@ const TOPUP_CATALOG_DATA = {
                 title: "Promo Spesial MLBB",
                 icon: "fa-fire",
                 items: [
-                    { id: "ml-wdp1", name: "Weekly Diamond Pass (WDP)", note: "Total 220 DM + Starlight Point", price: 28500, badge: "TERLARIS" },
-                    { id: "ml-wdp2", name: "2x Weekly Diamond Pass", note: "Aktif 14 Hari Berturut-turut", price: 56500, badge: "HEMAT" },
-                    { id: "ml-twilight", name: "Twilight Pass", note: "Bonus Skin & Tiket Eksklusif", price: 145000, badge: "PROMO" }
+                    { id: "ml-wdp1", name: "Weekly Diamond Pass (WDP)", note: "Total 220 DM + Starlight Point", price: 30399, badge: "TERLARIS" },
+                    { id: "ml-wdp2", name: "2x Weekly Diamond Pass", note: "Aktif 14 Hari Berturut-turut", price: 59499, badge: "HEMAT" },
+                    { id: "ml-wdp3", name: "3x Weakly Diamond Pass", note: "Aktif 21 Hari Berturut-turut", price: 88000, badge: "PROMO" }
                 ]
             },
             {
-                title: "Top-Up Diamond MLBB",
+                title: "Top-Up Diamond MLBB (Beberapa Terbatas)",
                 icon: "fa-gem",
                 items: [
-                    { id: "ml-86", name: "86 Diamonds", note: "78 + 8 Bonus DM", price: 22000 },
-                    { id: "ml-172", name: "172 Diamonds", note: "156 + 16 Bonus DM", price: 43500 },
-                    { id: "ml-257", name: "257 Diamonds", note: "234 + 23 Bonus DM", price: 65000 },
-                    { id: "ml-344", name: "344 Diamonds", note: "312 + 32 Bonus DM", price: 86500 },
-                    { id: "ml-514", name: "514 Diamonds", note: "468 + 46 Bonus DM", price: 129000 },
-                    { id: "ml-706", name: "706 Diamonds", note: "625 + 81 Bonus DM", price: 175000 },
-                    { id: "ml-1050", name: "1050 Diamonds", note: "933 + 117 Bonus DM", price: 260000 },
-                    { id: "ml-2195", name: "2195 Diamonds", note: "1860 + 335 Bonus DM", price: 525000 }
+                    { id: "ml-6", name: "6 Diamonds", note: "5 DM", price: 999 },
+                    { id: "ml-19", name: "19 Diamonds", note: "17 + 2 Bonus DM", price: 5899 },
+                    { id: "ml-28", name: "28 Diamonds", note: "25 + 3 Bonus DM", price: 8729 },
+                    { id: "ml-54", name: "54 Diamonds", note: "50 + 4 Bonus DM", price: 15999 },
+                    { id: "ml-85", name: "85 Diamonds", note: "77 + 8 Bonus DM", price: 24599 },
+                    { id: "ml-110", name: "110 Diamonds", note: "101 + 9 Bonus DM", price: 32699 },
+                    { id: "ml-222", name: "222 Diamonds", note: "201 + 21 Bonus DM", price: 65129 },
+                    { id: "ml-300", name: "300 Diamonds", note: "270 + 30 Bonus DM", price: 87029 }
                 ]
             },
             {
-                title: "Item Kharisma & Starlight",
+                title: "Point Charisma/Item Gift MLBB (Terbatas",
                 icon: "fa-heart",
                 items: [
-                    { id: "ml-rose", name: "Gold Rose (Gift)", note: "+1.000 Poin Kharisma", price: 15000, badge: "POPULER" },
-                    { id: "ml-angel", name: "Angel Ark (Gift)", note: "+5.000 Poin Kharisma", price: 68000 },
-                    { id: "ml-yacht", name: "Yacht / Kapal Pesiar", note: "+10.000 Poin Kharisma", price: 130000 },
-                    { id: "ml-lambo", name: "Supercar / Lamborghini", note: "+25.000 Poin Kharisma", price: 315000, badge: "SULTAN" },
-                    { id: "ml-sl1", name: "Starlight Card Normal", note: "Via Gift (Pertemanan 7 Hari)", price: 45000 },
-                    { id: "ml-sl2", name: "Starlight Card Plus", note: "Via Gift + Bonus Level", price: 105000 }
+                    { id: "25k-point", name: "Random (Gift)", note: "+25.000 Poin Kharisma", price: 3000, badge: "POPULER" },
+                    { id: "50k-point", name: "Random (Gift)", note: "+50.000 Poin Kharisma", price: 6000 },
+                    { id: "100k-point", name: "Random Berdiamond (Gift)", note: "+100.000 Poin Kharisma", price: 10000 },
+                    { id: "150k-point", name: "Random Berdiamond (Gift)", note: "+150.000 Poin Kharisma", price: 15999, badge: "SULTAN" },
+                    { id: "200k-point", name: "Random Berdiamond (Gift)", note: "+200.000 Poin Kharisma", price: 24999 },
+                    { id: "ml-starlight", name: "Starlight Card", note: "Via Gift (Pertemanan 7 Hari)", price: 28499 }
                 ]
             }
         ]
