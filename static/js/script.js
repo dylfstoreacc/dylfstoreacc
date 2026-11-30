@@ -2,7 +2,7 @@
 // KONFIGURASI UTAMA DYLF STOREacc (MUDAH DIEDIT)
 // =========================================================================
 const ADMIN_WA_NUMBER = "6285266953530";
-const QRIS_IMAGE_PATH = "static/img/produk/qris.png"; 
+const QRIS_IMAGE_PATH = "static/img/produk/qris.jpg"; 
 const REALTIME_INTERVAL_MS = 15000; 
 
 // DATA PRICELIST TOP-UP, ITEM KHARISMA & PROMO
