@@ -58,21 +58,20 @@ const TOPUP_CATALOG_DATA = {
                 title: "Promo & Membership FF",
                 icon: "fa-fire",
                 items: [
-                    { id: "ff-mm", name: "Membership Mingguan", note: "Total 450 Diamonds", price: 29000, badge: "PROMO" },
-                    { id: "ff-mb", name: "Membership Bulanan", note: "Total 2.600 Diamonds", price: 85000, badge: "HEMAT" },
-                    { id: "ff-bp", name: "Booyah Pass Card", note: "Akses Premium Season", price: 42000 }
+                    { id: "ff-mm", name: "Membership Mingguan", note: "Total 450 Diamonds", price: 25999, badge: "PROMO" },
+                    { id: "ff-mb", name: "Membership Bulanan", note: "Total 2.600 Diamonds", price: 85000, badge: "HEMAT" }
                 ]
             },
             {
                 title: "Top-Up Diamond FF",
                 icon: "fa-gem",
                 items: [
-                    { id: "ff-70", name: "70 Diamonds", note: "Proses Kilat Via ID", price: 10000 },
-                    { id: "ff-140", name: "140 Diamonds", note: "Proses Kilat Via ID", price: 19500 },
-                    { id: "ff-355", name: "355 Diamonds", note: "Proses Kilat Via ID", price: 48000 },
-                    { id: "ff-720", name: "720 Diamonds", note: "Proses Kilat Via ID", price: 95000 },
-                    { id: "ff-1450", name: "1450 Diamonds", note: "Proses Kilat Via ID", price: 188000 },
-                    { id: "ff-2180", name: "2180 Diamonds", note: "Proses Kilat Via ID", price: 282000 }
+                    { id: "ff-5", name: "5 Diamonds", note: "Proses Kilat Via ID", price: 899 },
+                    { id: "ff-25", name: "25 Diamonds", note: "Proses Kilat Via ID", price: 3999 },
+                    { id: "ff-50", name: "50 Diamonds", note: "Proses Kilat Via ID", price: 6999 },
+                    { id: "ff-70", name: "70 Diamonds", note: "Proses Kilat Via ID", price: 8999 },
+                    { id: "ff-140", name: "140 Diamonds", note: "Proses Kilat Via ID", price: 16129 },
+                    { id: "ff-355", name: "355 Diamonds", note: "Proses Kilat Via ID", price: 46999 }
                 ]
             }
         ]
@@ -86,12 +85,12 @@ const TOPUP_CATALOG_DATA = {
                 title: "Flash Promo & Game Populer",
                 icon: "fa-bolt",
                 items: [
-                    { id: "pubg-60", name: "PUBG Mobile - 60 UC", note: "Region Indonesia / Global", price: 14500, badge: "FLASH" },
-                    { id: "pubg-325", name: "PUBG Mobile - 325 UC", note: "300 + 25 Bonus UC", price: 72000 },
-                    { id: "pubg-660", name: "PUBG Mobile - 660 UC", note: "600 + 60 Bonus UC", price: 142000, badge: "PROMO" },
-                    { id: "hok-80", name: "Honor of Kings - 80 Tokens", note: "Proses Cepat Via UID", price: 15000 },
-                    { id: "hok-240", name: "Honor of Kings - 240 Tokens", note: "Proses Cepat Via UID", price: 44000 },
-                    { id: "hok-wk", name: "Honor of Kings - Weekly Plus", note: "Kartu Mingguan Hemat", price: 39000 }
+                    { id: "pubg-60", name: "PUBG Mobile - 60 UC", note: "Region Indonesia / Global", price: 15999, badge: "FLASH" },
+                    { id: "pubg-120", name: "PUBG Mobile - 120 UC", price: 32000 },
+                    { id: "pubg-325", name: "PUBG Mobile - 325 UC", note: "300 + 25 Bonus UC", price: 80000, badge: "PROMO" },
+                    { id: "mcgg-12", name: "12 Diamonds", note: "11 + 1 Diamonds", price: 4129 },
+                    { id: "mcgg-19", name: "19 Diamonds", note: "17 + 2 Diamonds", price: 6129 },
+                    { id: "mcgg-28", name: "28 Diamonds", note: "25 + 3 Diamonds", price: 8129 }
                 ]
             }
         ]
