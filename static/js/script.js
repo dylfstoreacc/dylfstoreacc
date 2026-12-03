@@ -1,6 +1,5 @@
-// =========================================================================
-// KONFIGURASI UTAMA DYLF STOREacc (MUDAH DIEDIT)
-// =========================================================================
+
+// KONFIGURASI UTAMA DYLF STOREacc 
 const ADMIN_WA_NUMBER = "6285266953530";
 const QRIS_IMAGE_PATH = "static/img/produk/qris.jpg"; 
 const REALTIME_INTERVAL_MS = 15000; 
