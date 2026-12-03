@@ -44,7 +44,7 @@ const TOPUP_CATALOG_DATA = {
                     { id: "100k-point", name: "Random Berdiamond (Gift)", note: "+100.000 Poin Kharisma", price: 10000 },
                     { id: "150k-point", name: "Random Berdiamond (Gift)", note: "+150.000 Poin Kharisma", price: 15999, badge: "SULTAN" },
                     { id: "200k-point", name: "Random Berdiamond (Gift)", note: "+200.000 Poin Kharisma", price: 24999 },
-                    { id: "ml-starlight", name: "Starlight Card", note: "Via Gift (Pertemanan 7 Hari)", price: 28499 }
+                    { id: "ml-starlight", name: "Starlight Card", note: "Via Gift (Pertemanan 7 Hari)", price: 30999 }
                 ]
             }
         ]
