@@ -87,9 +87,9 @@ const TOPUP_CATALOG_DATA = {
                     { id: "pubg-60", name: "PUBG Mobile - 60 UC", note: "Region Indonesia / Global", price: 15999, badge: "FLASH" },
                     { id: "pubg-120", name: "PUBG Mobile - 120 UC", price: 32000 },
                     { id: "pubg-325", name: "PUBG Mobile - 325 UC", note: "300 + 25 Bonus UC", price: 80000, badge: "PROMO" },
-                    { id: "mcgg-12", name: "12 Diamonds", note: "11 + 1 Diamonds", price: 4129 },
-                    { id: "mcgg-19", name: "19 Diamonds", note: "17 + 2 Diamonds", price: 6129 },
-                    { id: "mcgg-28", name: "28 Diamonds", note: "25 + 3 Diamonds", price: 8129 }
+                    { id: "mcgg-12", name: "MCGG - 12 Diamonds", note: "11 + 1 Diamonds", price: 4129 },
+                    { id: "mcgg-19", name: "MCGG - 19 Diamonds", note: "17 + 2 Diamonds", price: 6129 },
+                    { id: "mcgg-28", name: "MCGG - 28 Diamonds", note: "25 + 3 Diamonds", price: 8129 }
                 ]
             }
         ]
