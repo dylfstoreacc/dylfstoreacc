@@ -1,7 +1,7 @@
 
 // KONFIGURASI UTAMA DYLF STOREacc 
 const ADMIN_WA_NUMBER = "6285266953530";
-const QRIS_IMAGE_PATH = "static/img/produk/qriss.jpg"; 
+const QRIS_IMAGE_PATH = "static/img/produk/qris.png"; 
 const REALTIME_INTERVAL_MS = 15000; 
 
 // DATA PRICELIST TOP-UP, ITEM KHARISMA & PROMO
@@ -544,7 +544,7 @@ function initTopupCatalog() {
         qrisImg.onerror = function() {
             if (!this.dataset.triedJpg) {
                 this.dataset.triedJpg = "true";
-                this.src = "static/img/produk/qriss.jpg";
+                this.src = "static/img/produk/qris.jpg";
             } else {
                 this.src = "https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=DYLF_STOREACC_QRIS_PAYMENT";
             }
