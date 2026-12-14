@@ -24,7 +24,7 @@ const TOPUP_CATALOG_DATA = {
                 title: "Top-Up Diamond MLBB (Beberapa Terbatas)",
                 icon: "fa-gem",
                 items: [
-                    { id: "ml-6", name: "6 Diamonds", note: "5 DM", price: 999 },
+                    { id: "ml-5", name: "5 Diamonds", price: 999 },
                     { id: "ml-19", name: "19 Diamonds", note: "17 + 2 Bonus DM", price: 5899 },
                     { id: "ml-28", name: "28 Diamonds", note: "25 + 3 Bonus DM", price: 8729 },
                     { id: "ml-54", name: "54 Diamonds", note: "50 + 4 Bonus DM", price: 15999 },
