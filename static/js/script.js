@@ -35,7 +35,7 @@ const TOPUP_CATALOG_DATA = {
                 ]
             },
             {
-                title: "Point Charisma/Item Gift MLBB (Terbatas)",
+                title: "Point Charisma/Item Gift MLBB (Kosong Stok)",
                 icon: "fa-heart",
                 items: [
                     { id: "25k-point", name: "Random (Gift)", note: "+25.000 Poin Kharisma", price: 3000, badge: "POPULER" },
@@ -69,7 +69,7 @@ const TOPUP_CATALOG_DATA = {
                     { id: "ff-25", name: "25 Diamonds", note: "Proses Kilat Via ID", price: 3999 },
                     { id: "ff-50", name: "50 Diamonds", note: "Proses Kilat Via ID", price: 6999 },
                     { id: "ff-70", name: "70 Diamonds", note: "Proses Kilat Via ID", price: 8999 },
-                    { id: "ff-140", name: "140 Diamonds", note: "Proses Kilat Via ID", price: 16129 },
+                    { id: "ff-140", name: "140 Diamonds", note: "Proses Kilat Via ID", price: 18329 },
                     { id: "ff-355", name: "355 Diamonds", note: "Proses Kilat Via ID", price: 46999 }
                 ]
             }
