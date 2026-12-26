@@ -15,8 +15,8 @@ const TOPUP_CATALOG_DATA = {
                 title: "Promo Spesial MLBB",
                 icon: "fa-fire",
                 items: [
-                    { id: "ml-wdp1", name: "Weekly Diamond Pass (WDP)", note: "Total 220 DM + Bonus Item (Starlight Points, WDP Choice Bundle, Late Sign-In Card)", price: 29199, badge: "TERBATAS" },
-                    { id: "ml-wdp2", name: "2x Weekly Diamond Pass (WDP)", note: "Aktif 14 Hari Berturut-turut", price: 59499, badge: "HEMAT" },
+                    { id: "ml-wdp1", name: "Weekly Diamond Pass (WDP)", note: "Total 220 DM + Bonus Item (Starlight Points, WDP Choice Bundle, Late Sign-In Card)", price: 29499, badge: "TERBATAS" },
+                    { id: "ml-wdp2", name: "2x Weekly Diamond Pass (WDP)", note: "Aktif 14 Hari Berturut-turut", price: 59199, badge: "HEMAT" },
                     { id: "ml-wdp3", name: "3x Weakly Diamond Pass (WDP)", note: "Aktif 21 Hari Berturut-turut", price: 88000, badge: "PROMO" }
                 ]
             },
