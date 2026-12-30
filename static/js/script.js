@@ -16,26 +16,28 @@ const TOPUP_CATALOG_DATA = {
                 icon: "fa-fire",
                 items: [
                     { id: "ml-wdp1", name: "Weekly Diamond Pass (WDP)", note: "Total 220 DM + Bonus Item (Starlight Points, WDP Choice Bundle, Late Sign-In Card)", price: 29499, badge: "TERBATAS" },
-                    { id: "ml-wdp2", name: "2x Weekly Diamond Pass (WDP)", note: "Aktif 14 Hari Berturut-turut", price: 59199, badge: "HEMAT" },
-                    { id: "ml-wdp3", name: "3x Weakly Diamond Pass (WDP)", note: "Aktif 21 Hari Berturut-turut", price: 88000, badge: "PROMO" }
+                    { id: "ml-wdp2", name: "2x Weekly Diamond Pass (WDP)", note: "Aktif 14 Hari Berturut-turut", price: 58299, badge: "HEMAT" },
+                    { id: "ml-wdp3", name: "3x Weakly Diamond Pass (WDP)", note: "Aktif 21 Hari Berturut-turut", price: 87599, badge: "PROMO" },
+                    { id: "ml-wdp4", name: "4x Weakly Diamond Pass (WDP)", note: "Aktif 28 Hari Berturut-turut", price: 124999, badge: "PROMO SULTAN" }
                 ]
             },
             {
                 title: "Top-Up Diamond MLBB (Beberapa Terbatas)",
                 icon: "fa-gem",
                 items: [
-                    { id: "ml-5", name: "5 Diamonds", price: 999 },
-                    { id: "ml-19", name: "19 Diamonds", note: "17 + 2 Bonus DM", price: 5899 },
-                    { id: "ml-28", name: "28 Diamonds", note: "25 + 3 Bonus DM", price: 8729 },
-                    { id: "ml-54", name: "54 Diamonds", note: "50 + 4 Bonus DM", price: 15999 },
+                    { id: "ml-5", name: "5 Diamonds", price: 899 },
+                    { id: "ml-12", name: "12 Diamonds", note: "11 + 1 Bonus DM", price: 3799 },
+                    { id: "ml-19", name: "19 Diamonds", note: "17 + 2 Bonus DM", price: 5999 },
+                    { id: "ml-28", name: "28 Diamonds", note: "25 + 3 Bonus DM", price: 8799 },
+                    { id: "ml-54", name: "54 Diamonds", note: "50 + 4 Bonus DM", price: 15949 },
                     { id: "ml-85", name: "85 Diamonds", note: "77 + 8 Bonus DM", price: 24599 },
-                    { id: "ml-110", name: "110 Diamonds", note: "101 + 9 Bonus DM", price: 32699 },
+                    { id: "ml-110", name: "110 Diamonds", note: "101 + 9 Bonus DM", price: 32599 },
                     { id: "ml-222", name: "222 Diamonds", note: "201 + 21 Bonus DM", price: 65129 },
                     { id: "ml-300", name: "300 Diamonds", note: "270 + 30 Bonus DM", price: 87029 }
                 ]
             },
             {
-                title: "Point Charisma/Item Gift MLBB (Kosong Stok)",
+                title: "Point Charisma/Item Gift MLBB (Stok Belum Tersedia)",
                 icon: "fa-heart",
                 items: [
                     { id: "25k-point", name: "Random (Gift)", note: "+25.000 Poin Kharisma", price: 3000, badge: "POPULER" },
@@ -43,7 +45,7 @@ const TOPUP_CATALOG_DATA = {
                     { id: "100k-point", name: "Random Berdiamond (Gift)", note: "+100.000 Poin Kharisma", price: 10000 },
                     { id: "150k-point", name: "Random Berdiamond (Gift)", note: "+150.000 Poin Kharisma", price: 15999, badge: "SULTAN" },
                     { id: "200k-point", name: "Random Berdiamond (Gift)", note: "+200.000 Poin Kharisma", price: 24999 },
-                    { id: "ml-starlight", name: "Starlight Card", note: "Via Gift (Pertemanan 7 Hari)", price: 30999 }
+                    { id: "ml-starlight", name: "Starlight Card", note: "Via Gift (Pertemanan 7 Hari)", price: 31999 }
                 ]
             }
         ]
@@ -57,8 +59,8 @@ const TOPUP_CATALOG_DATA = {
                 title: "Promo & Membership FF",
                 icon: "fa-fire",
                 items: [
-                    { id: "ff-mm", name: "Membership Mingguan", note: "Total 450 Diamonds", price: 25999, badge: "PROMO" },
-                    { id: "ff-mb", name: "Membership Bulanan", note: "Total 2.600 Diamonds", price: 85000, badge: "HEMAT" }
+                    { id: "ff-mm", name: "Membership Mingguan", note: "Total 450 Diamonds", price: 27999, badge: "PROMO" },
+                    { id: "ff-mb", name: "Membership Bulanan", note: "Total 2.600 Diamonds", price: 90599, badge: "HEMAT" }
                 ]
             },
             {
@@ -66,10 +68,12 @@ const TOPUP_CATALOG_DATA = {
                 icon: "fa-gem",
                 items: [
                     { id: "ff-5", name: "5 Diamonds", note: "Proses Kilat Via ID", price: 899 },
-                    { id: "ff-25", name: "25 Diamonds", note: "Proses Kilat Via ID", price: 3999 },
-                    { id: "ff-50", name: "50 Diamonds", note: "Proses Kilat Via ID", price: 6999 },
-                    { id: "ff-70", name: "70 Diamonds", note: "Proses Kilat Via ID", price: 8999 },
+                    { id: "ff-12", name: "12 Diamonds", note: "Proses Kilat Via ID", price: 1829 },
+                    { id: "ff-25", name: "25 Diamonds", note: "Proses Kilat Via ID", price: 3799 },
+                    { id: "ff-50", name: "50 Diamonds", note: "Proses Kilat Via ID", price: 7129 },
+                    { id: "ff-70", name: "70 Diamonds", note: "Proses Kilat Via ID", price: 9199 },
                     { id: "ff-140", name: "140 Diamonds", note: "Proses Kilat Via ID", price: 18329 },
+                    { id: "ff-280", name: "280 Diamonds", note: "Proses Kilat Via ID", price: 39199 },
                     { id: "ff-355", name: "355 Diamonds", note: "Proses Kilat Via ID", price: 46999 }
                 ]
             }
@@ -84,12 +88,14 @@ const TOPUP_CATALOG_DATA = {
                 title: "Flash Promo & Game Populer",
                 icon: "fa-bolt",
                 items: [
-                    { id: "pubg-60", name: "PUBG Mobile - 60 UC", note: "Region Indonesia / Global", price: 15999, badge: "FLASH" },
-                    { id: "pubg-120", name: "PUBG Mobile - 120 UC", price: 32000 },
-                    { id: "pubg-325", name: "PUBG Mobile - 325 UC", note: "300 + 25 Bonus UC", price: 80000, badge: "PROMO" },
-                    { id: "mcgg-12", name: "MCGG - 12 Diamonds", note: "11 + 1 Diamonds", price: 4129 },
-                    { id: "mcgg-19", name: "MCGG - 19 Diamonds", note: "17 + 2 Diamonds", price: 6129 },
-                    { id: "mcgg-28", name: "MCGG - 28 Diamonds", note: "25 + 3 Diamonds", price: 8129 }
+                    { id: "pubg-60", name: "PUBG Mobile - 60 UC", price: 16999, badge: "FLASH" },
+                    { id: "pubg-120", name: "PUBG Mobile - 120 UC", price: 29899 },
+                    { id: "pubg-325", name: "PUBG Mobile - 325 UC", note: "300 + 25 Bonus UC", price: 79999, badge: "PROMO" },
+                    { id: "pubg-660", name: "PUBG Mobile - 660 UC", note: "600 + 60 Bonus UC", price: 167999, badge: "PROMO" },
+                    { id: "mcgg-12", name: "MCGG - 12 Diamonds", note: "11 + 1 Diamonds", price: 3499 },
+                    { id: "mcgg-19", name: "MCGG - 19 Diamonds", note: "17 + 2 Diamonds", price: 7199 },
+                    { id: "mcgg-28", name: "MCGG - 28 Diamonds", note: "25 + 3 Diamonds", price: 10129 },
+                    { id: "mcgg-44", name: "MCGG - 44 Diamonds", note: "40 + 4 Diamonds", price: 12699 }
                 ]
             }
         ]
