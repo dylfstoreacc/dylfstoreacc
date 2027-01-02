@@ -19,7 +19,7 @@ const TOPUP_CATALOG_DATA = {
                     { id: "ml-wdp2", name: "2x Weekly Diamond Pass (WDP)", note: "Aktif 14 Hari Berturut-turut", price: 58299, badge: "HEMAT" },
                     { id: "ml-wdp3", name: "3x Weakly Diamond Pass (WDP)", note: "Aktif 21 Hari Berturut-turut", price: 87599, badge: "PROMO" },
                     { id: "ml-wdp4", name: "4x Weakly Diamond Pass (WDP)", note: "Aktif 28 Hari Berturut-turut", price: 124999, badge: "PROMO SULTAN" },
-                    { id: "ml-wdp5", name: "5x Weakly Diamond Pass (WDP)", note: "Aktif 35 Hari Berturut-turut", price: 155599, badge: "PROMO SULTAN BULANAN" }
+                    { id: "ml-wdp5", name: "5x Weakly Diamond Pass (WDP)", note: "Aktif 35 Hari Berturut-turut", price: 155599, badge: "PROMO BULANAN" }
                 ]
             },
             {
